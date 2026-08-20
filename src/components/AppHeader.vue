@@ -304,7 +304,7 @@ export default {
 						:aria-expanded="$store.options.view === 'toc'"
 						@click="toggleView('toc')"
 					>
-						<IconTableOfContents />
+						<IconToc />
 						<span class="tify-header-button-label">{{ $translate('Contents') }}</span>
 					</button>
 
