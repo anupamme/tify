@@ -96,9 +96,6 @@ export default {
 						this.toggleView('collection');
 					}
 					break;
-				case '7':
-					this.toggleView('help');
-					break;
 				case 'b':
 					if (this.$store.manifest) {
 						this.toggleDoublePage();
@@ -106,6 +103,9 @@ export default {
 					break;
 				case 'f':
 					this.fullscreen.toggle();
+					break;
+				case 'h':
+					this.toggleView('help');
 					break;
 				default:
 			}

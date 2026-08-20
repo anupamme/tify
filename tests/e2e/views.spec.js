@@ -55,7 +55,7 @@ describe('Views', () => {
 		cy.get('.tify').type('6');
 		cy.contains('[aria-expanded="true"]', 'Collection');
 
-		cy.get('.tify').type('7');
+		cy.get('.tify').type('h');
 		cy.contains('[aria-expanded="true"]', 'Help');
 	});
 });

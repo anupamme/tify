@@ -25,7 +25,7 @@ TIFY can be fully controlled via keyboard.
 | Info | <kbd>4</kbd> |
 | Export | <kbd>5</kbd> |
 | Collection | <kbd>6</kbd> (if available) |
-| Help | <kbd>7</kbd> |
+| Help | <kbd>H</kbd> |
 | Toggle fullscreen | <kbd>F</kbd> |
 
 ### Turning Pages
