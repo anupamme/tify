@@ -31,7 +31,7 @@ describe('Media', () => {
 		cy.get('[title="Rotate"].-active');
 		cy.get('.tify-dropdown.-active [title="Toggle image filters"]');
 
-		cy.get('.tify').type('{shift}0');
+		cy.get('.tify').type('0');
 		cy.url().should(
 			'include',
 			`/?manifest=${encodeURIComponent(`${Cypress.env('iiifApiUrl')}/manifests/gdz-HANS_DE_7_w042081.json`)}`,
