@@ -495,14 +495,7 @@ export default {
 				this.$store.rootElement.focus();
 			}
 
-			// Reset pan, zoom, rotation and filters
-			const zeroKeyCodes = [
-				45, // Insert (Shift+Numpad0)
-				48, // 0
-				96, // Numpad0
-			];
-
-			if (zeroKeyCodes.includes(event.keyCode)) {
+			if (event.key === 'Home') {
 				this.resetImage();
 			}
 		},
